@@ -1,1 +1,0 @@
-import{_ as o}from"./Dc19MUK3.js";import{u as t}from"./D1m821vK.js";import{e as a,f as n,o as c}from"./BMm17SgE.js";import"./gBhMBaoM.js";const f=a({__name:"index",setup(r){return t({route:"/contact/",title:"聯絡合作與審查洽詢｜侯威華 Wei-Hua Hou",description:"與侯威華聯繫洽談招生與獎學金審查、技術面談、AI 系統開發或網站設計交流。",pageType:"ContactPage"}),(s,i)=>{const e=o;return c(),n(e)}}});export{f as default};

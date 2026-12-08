@@ -1,0 +1,1 @@
+import{_ as o}from"./Bil_Z_RO.js";import{u as t}from"./CpaiI-YY.js";import{e as r,f as s,o as a}from"./CfuuJ-Ns.js";const u=r({__name:"index",setup(n){return t({route:"/resume/",title:"完整履歷與獲獎年表｜侯威華 Wei-Hua Hou",description:"侯威華完整學經歷、ICIM 2024 與 IEEE ICKII 2024 最佳論文獎、工研院實習與產學合作專案年表，支援篩選與列印輸出。",pageType:"ProfilePage"}),(i,m)=>{const e=o;return a(),s(e)}}});export{u as default};
