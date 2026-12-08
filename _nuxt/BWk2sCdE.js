@@ -1,0 +1,1 @@
+import{_ as o}from"./DCQMD5m4.js";import{u as t}from"./BEW7hnR2.js";import{e as a,f as n,o as c}from"./au1DrZYv.js";const u=a({__name:"index",setup(s){return t({route:"/contact/",title:"聯絡我｜侯威華 Wei-Hua Hou",description:"寫信給侯威華：面談、產學合作、AI 系統開發或網站設計交流。Email：weslyhou@gmail.com",pageType:"ContactPage"}),(i,r)=>{const e=o;return c(),n(e)}}});export{u as default};
